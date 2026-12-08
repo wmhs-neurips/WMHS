@@ -1169,6 +1169,37 @@ main {
   font-size: 0.95rem;
 }
 
+.talk-abstract {
+  margin-top: 0.5rem;
+}
+
+.talk-abstract summary {
+  min-height: 2.75rem;
+  padding-block: 0.65rem;
+  cursor: pointer;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.talk-abstract summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.talk-abstract-text {
+  max-width: 68ch;
+  padding-bottom: 0.55rem;
+}
+
+.talk-abstract-text p {
+  color: inherit;
+  line-height: 1.65;
+}
+
+.talk-abstract-text p + p {
+  margin-top: 0.8rem;
+}
+
 .oral-list {
   display: grid;
   gap: 0;
